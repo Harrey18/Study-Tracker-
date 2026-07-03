@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Roadmap Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <div>
+            <h1>Study Roadmap Tracker</h1>
+            <p>Plan • Track • Complete</p>
+        </div>
+
+        <button id="darkModeBtn" class="dark-mode-btn">
+            🌙
+        </button>
+
+    </header>
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchSubject"
+            placeholder="Search Subject..."
+            autocomplete="off"
+        >
+
+    </section>
+
+    <section class="add-subject-card">
+
+        <h2>Add Subject</h2>
+
+        <div class="form-group">
+
+            <label for="subjectName">
+                Subject Name
+            </label>
+
+            <input
+                type="text"
+                id="subjectName"
+                placeholder="Example: Data Structures"
+            >
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="targetDays">
+                Target Days
+            </label>
+
+            <input
+                type="number"
+                id="targetDays"
+                min="1"
+                placeholder="Example: 30"
+            >
+
+        </div>
+
+        <button id="addSubjectBtn" class="primary-btn">
+            Add Subject
+        </button>
+
+    </section>
+
+    <section id="subjectsContainer">
+
+    </section>
+
+</div>
+
+<!-- Congratulations Popup -->
+
+<div id="congratsPopup" class="popup hidden">
+
+    <div class="popup-content">
+
+        <h2>🎉 Congratulations!</h2>
+
+        <p>
+            You completed this roadmap successfully.
+        </p>
+
+        <button id="closeCongrats">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Deadline Popup -->
+
+<div id="deadlinePopup" class="popup hidden">
+
+    <div class="popup-content">
+
+        <h2>⏰ Deadline Passed</h2>
+
+        <p>
+            The target date for this roadmap has passed.
+        </p>
+
+        <button id="closeDeadline">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+<script src="storage.js"></script>
+<script src="progress.js"></script>
+<script src="ui.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
